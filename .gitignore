@@ -1,0 +1,16 @@
+# Android build & Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+
+# Signing secrets (keep local only)
+*.jks
+*.keystore
+keystore.properties
+
+# IDE
+.idea/
+*.iml

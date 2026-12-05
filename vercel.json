@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/docs/privacy-policy.html" },
+    { "source": "/privacy-policy", "destination": "/docs/privacy-policy.html" },
+    { "source": "/privacy-policy.html", "destination": "/docs/privacy-policy.html" }
+  ]
+}
